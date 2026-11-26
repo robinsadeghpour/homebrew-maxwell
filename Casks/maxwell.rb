@@ -1,6 +1,6 @@
 cask "maxwell" do
-  version "0.1.74"
-  sha256 "a25765e1253b3458bf461cbbdfdf86d591c3c7a647428a640c59f658f366e428"
+  version "0.1.78"
+  sha256 "27f00b0f91ad3075367e27d20caa11eac3437f4ef1f03c7873a3196547f2191e"
 
   url "https://github.com/robinsadeghpour/maxwell/releases/download/v#{version}/Maxwell-v#{version}.dmg"
   name "Maxwell"
